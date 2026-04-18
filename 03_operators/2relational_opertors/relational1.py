@@ -1,0 +1,7 @@
+print("enter the two numbers")
+a=int(input())
+b=int(input())
+if a==b:
+    print("equal")
+else:
+    print("not equal")
